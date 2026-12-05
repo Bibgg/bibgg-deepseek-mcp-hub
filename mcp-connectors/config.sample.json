@@ -1,0 +1,32 @@
+{
+  "defaultModel": "deepseek/deepseek-chat:free",
+  "autoDiscoverModels": true,
+  "models": [
+    {
+      "id": "deepseek/deepseek-chat:free",
+      "name": "DeepSeek V3 (Default)",
+      "provider": "openrouter",
+      "openSource": true,
+      "enabled": true
+    },
+    {
+      "id": "deepseek/deepseek-r1:free",
+      "name": "DeepSeek R1 (Reasoning)",
+      "provider": "openrouter",
+      "openSource": true,
+      "enabled": true
+    }
+  ],
+  "plugins": {
+    "customMcpServers": [],
+    "appConnections": [
+      { "id": "github", "name": "GitHub", "enabled": true }
+    ],
+    "builtInTools": {
+      "webSearch": true,
+      "urlFetch": true,
+      "documentParsing": true,
+      "ocr": true
+    }
+  }
+}
